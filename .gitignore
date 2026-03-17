@@ -1,0 +1,52 @@
+# Android GitIgnore Template
+# https://github.com/github/gitignore/blob/main/Android.gitignore
+
+# Built objects
+*.pyc
+*.class
+*.dex
+
+# Build artifacts
+bin/
+gen/
+out/
+build/
+.gradle/
+.navigation/
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+/captures
+/.cxx
+/externalNativeBuild
+
+# Keystore files
+*.jks
+*.keystore
+*.p12
+
+# Local configuration
+local.properties
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+ehthumbs.db
+Thumbs.db
+
+# Secrets
+/secrets.properties
+google-services.json
